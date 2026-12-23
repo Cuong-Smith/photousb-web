@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhotoUSB Link</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b2430;--dim:#5a6675;--line:#dfe5ec;--accent:#0b7a6d}
+@media(prefers-color-scheme:dark){:root{--bg:#101214;--fg:#e6edf6;--dim:#a3afbd;--line:#2a313a;--accent:#4be3d3}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 "Segoe UI",system-ui,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:3rem 16px}
+h1{font-size:2rem;line-height:1.25;margin:0 0 .5rem}h2{font-size:1.25rem;margin:2.2rem 0 .4rem}
+a{color:var(--accent)}.dim{color:var(--dim)}hr{border:0;border-top:1px solid var(--line);margin:3rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>PhotoUSB Link</h1>
+<p>Phần mềm Windows giúp người chụp ảnh tải cả thư mục ảnh trên Google Drive về máy: dán link thư mục là đủ, không phải chọn từng ảnh.</p>
+<h2>Phần mềm làm gì</h2>
+<ul>
+<li>Mở thư mục từ link bạn dán, gồm cả các thư mục con.</li>
+<li>Tải nhiều ảnh cùng lúc, giữ nguyên ảnh gốc, rồi đối chiếu từng ảnh với Drive.</li>
+<li>Tải lại thì bỏ qua ảnh đã có trên máy.</li>
+</ul>
+<h2>Vì sao cần đăng nhập Google</h2>
+<p>Để đọc ảnh trong những thư mục mà Gmail của bạn được xem. Phần mềm xin quyền <code>drive.readonly</code>: xem và tải tệp trong Drive. Phần mềm không thể sửa, xóa hay gửi tệp lên Drive. Phần mềm chỉ mở những thư mục bạn dán link.</p>
+<p><a href="link-privacy.html">Chính sách quyền riêng tư</a></p>
+<hr>
+<div lang="en">
+<h2>In English</h2>
+<p>PhotoUSB Link is a Windows app for photographers. It downloads whole Google Drive folders of photos to the user's computer. The user pastes the link of a folder, and the app downloads the photos in it, including its subfolders, and verifies each one.</p>
+<p>Google sign-in is used only for that download. The app requests the <code>drive.readonly</code> scope, so it can view and download files but never change, delete or upload them. It opens only the folders whose links the user pastes.</p>
+<p><a href="link-privacy.html#en">Privacy policy</a></p>
+</div>
+</main>
+</body>
+</html>
