@@ -30,9 +30,11 @@ a{color:var(--accent)}.dim{color:var(--dim)}hr{border:0;border-top:1px solid var
 <li><b>Ảnh tải về</b> nằm trong thư mục bạn chọn trên máy.</li>
 <li><b>Phiên đăng nhập Google</b> được lưu trên máy bạn, mã hóa bằng hệ điều hành. Mật khẩu Google không bao giờ đi qua phần mềm.</li>
 <li><b>Nhật ký tải về</b> nằm trên máy bạn, gồm thời gian, dung lượng, tốc độ và mã lỗi. Nhật ký không được tự gửi đi đâu.</li>
+<li><b>Nhật ký lỗi</b> nằm trên máy bạn, gồm thời gian, phiên bản và chỗ phần mềm bị lỗi. Khi bạn bấm báo lỗi, phần mềm tạo một tệp chữ gồm nhật ký, mã máy, gói đang dùng và lời bạn kể. Bạn xem được tệp này và tự quyết định có gửi cho người bán hay không.</li>
 </ul>
 <h2>Chia sẻ dữ liệu</h2>
 <p>Dữ liệu Google của bạn không được bán, không dùng cho quảng cáo, không dùng để huấn luyện AI và không chia sẻ cho bên thứ ba.</p>
+<p>Để biết có bản mới hay không, phần mềm đọc một trang công khai trên GitHub Pages. Phần mềm không gửi gì về bạn hay máy bạn, nhưng GitHub thấy địa chỉ IP của bạn như khi mở một trang web.</p>
 <h2>Ngừng sử dụng và xóa dữ liệu</h2>
 <ul>
 <li>Thu hồi quyền tại <a href="https://myaccount.google.com/connections">trang kết nối của Tài khoản Google</a>. Phiên đăng nhập trên máy hết tác dụng ngay.</li>
@@ -52,9 +54,10 @@ a{color:var(--accent)}.dim{color:var(--dim)}hr{border:0;border-top:1px solid var
 <li><b>Drive files, under the <code>drive.readonly</code> scope.</b> This scope allows viewing and downloading every file your account can view. The app opens only the folders whose links you paste, reads the names, sizes and checksums of the files in them, and downloads the photos and videos to the folder you choose. It never changes, deletes or uploads files.</li>
 </ul>
 <h2>Storage</h2>
-<p>Downloaded photos are kept in the folder you choose. Your Google session is stored only on your computer, encrypted by the operating system. Download logs (times, sizes, speeds and error codes) also stay on your computer and are never sent automatically.</p>
+<p>Downloaded photos are kept in the folder you choose. Your Google session is stored only on your computer, encrypted by the operating system. Download logs (times, sizes, speeds and error codes) also stay on your computer and are never sent automatically. Error logs work the same way: when you choose to report a problem, the app writes one text file with the log, a device code, your plan and your own words. You can read it, and only you can send it.</p>
 <h2>Sharing</h2>
 <p>Google user data is not sold, used for advertising, used to train AI models or shared with third parties.</p>
+<p>The app reads a public page on GitHub Pages to learn whether a newer version exists. It sends nothing about you or your computer, but GitHub sees your IP address, as with any web page.</p>
 <p>PhotoUSB Link's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Deleting your data</h2>
 <p>Revoke access from your <a href="https://myaccount.google.com/connections">Google Account connections</a>. This ends the session on your computer at once. Delete the folder <code>PhotoUSB Link</code> in <code>%LOCALAPPDATA%</code> to remove the session, settings and logs.</p>

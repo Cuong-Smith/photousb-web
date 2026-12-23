@@ -1,0 +1,21 @@
+{
+  "studio": {
+    "Windows": {
+      "version": "6.4.8",
+      "news": ["Báo khi có bản mới", "Nút Hỗ trợ ở góc trái dưới: tạo tệp báo lỗi để gửi qua Zalo"],
+      "link": ""
+    },
+    "macOS": {
+      "version": "6.4.7",
+      "news": ["Hàng chờ nhiều thư mục ở tab Tải về", "Giải nén nhiều ZIP một lần", "Vá lỗi an toàn khi đọc tên ảnh và mở tệp tải về"],
+      "link": ""
+    }
+  },
+  "link": {
+    "Windows": {
+      "version": "2.3",
+      "news": ["Báo khi có bản mới", "Nút Hỗ trợ ở góc trái dưới: tạo tệp báo lỗi để gửi qua Zalo"],
+      "link": ""
+    }
+  }
+}

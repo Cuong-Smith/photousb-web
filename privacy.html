@@ -29,10 +29,12 @@ a{color:var(--accent)}.dim{color:var(--dim)}hr{border:0;border-top:1px solid var
 <ul>
 <li><b>Phiên đăng nhập Google</b> được lưu trên máy bạn, mã hóa bằng Windows. Mật khẩu Google không bao giờ đi qua phần mềm.</li>
 <li><b>Nhật ký gửi và tải về</b> nằm trên máy bạn, gồm thời gian, dung lượng, tốc độ và mã lỗi. Nhật ký không được tự gửi đi đâu.</li>
+<li><b>Nhật ký lỗi</b> nằm trên máy bạn, gồm thời gian, phiên bản và chỗ phần mềm bị lỗi. Khi bạn bấm báo lỗi, phần mềm tạo một tệp chữ gồm nhật ký, mã máy, gói đang dùng và lời bạn kể. Bạn xem được tệp này và tự quyết định có gửi cho người bán hay không.</li>
 </ul>
 <h2>Chia sẻ dữ liệu</h2>
 <p>Dữ liệu Google của bạn không được bán, không dùng cho quảng cáo, không dùng để huấn luyện AI và không chia sẻ cho bên thứ ba.</p>
 <p>Khi bạn bấm đo mạng mà chưa đăng nhập Google, phần mềm gửi dữ liệu ngẫu nhiên tới máy chủ đo tốc độ của Cloudflare. Dữ liệu này không chứa ảnh hay thông tin tài khoản, nhưng Cloudflare thấy địa chỉ IP của bạn như khi mở một trang web.</p>
+<p>Để biết có bản mới hay không, phần mềm đọc một trang công khai trên GitHub Pages. Phần mềm không gửi gì về bạn hay máy bạn, nhưng GitHub thấy địa chỉ IP của bạn như khi mở một trang web.</p>
 <h2>Ngừng sử dụng và xóa dữ liệu</h2>
 <ul>
 <li>Bấm <b>Đăng xuất</b> trong phần mềm để xóa phiên đăng nhập trên máy.</li>
@@ -53,7 +55,8 @@ a{color:var(--accent)}.dim{color:var(--dim)}hr{border:0;border-top:1px solid var
 <li><b>Files and folders covered by the <code>drive.file</code> scope</b>, to create folders, upload photos where you choose, download the photos you pick to your computer, and verify them. The app cannot read your other files.</li>
 </ul>
 <h2>Storage</h2>
-<p>Your Google session is stored only on your computer, encrypted by Windows. Upload and download logs (times, sizes, speeds and error codes) also stay on your computer and are never sent automatically.</p>
+<p>Your Google session is stored only on your computer, encrypted by Windows. Upload and download logs (times, sizes, speeds and error codes) also stay on your computer and are never sent automatically. Error logs work the same way: when you choose to report a problem, the app writes one text file with the log, a device code, your plan and your own words. You can read it, and only you can send it.</p>
+<p>The app reads a public page on GitHub Pages to learn whether a newer version exists. It sends nothing about you or your computer, but GitHub sees your IP address, as with any web page.</p>
 <h2>Sharing</h2>
 <p>Google user data is not sold, used for advertising, used to train AI models or shared with third parties. If you run the network speed test while signed out, random data is sent to Cloudflare's speed test server. It contains no photos or account information, but Cloudflare sees your IP address.</p>
 <p>PhotoUSB Studio's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
