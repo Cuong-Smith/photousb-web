@@ -16,6 +16,11 @@
       "version": "2.3",
       "news": ["Báo khi có bản mới", "Nút Hỗ trợ ở góc trái dưới: tạo tệp báo lỗi để gửi qua Zalo"],
       "link": ""
+    },
+    "macOS": {
+      "version": "2.3",
+      "news": ["Bản đầu tiên cho Mac: dán link thư mục Drive, app tải hết ảnh bên trong"],
+      "link": ""
     }
   }
 }
